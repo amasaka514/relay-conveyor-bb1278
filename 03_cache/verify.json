@@ -1,0 +1,32 @@
+{
+  "Simulation.blend/S01": [
+    "72 frames in memory (41 KiB).",
+    true,
+    true
+  ],
+  "Simulation.blend/S02": [
+    "336 frames in memory (193 KiB).",
+    true,
+    true
+  ],
+  "Simulation.blend/S03": [
+    "391 frames in memory (225 KiB).",
+    true,
+    true
+  ],
+  "Relay.blend/S01": [
+    "72 frames in memory (41 KiB).",
+    true,
+    true
+  ],
+  "Relay.blend/S02": [
+    "336 frames in memory (193 KiB).",
+    true,
+    true
+  ],
+  "Relay.blend/S03": [
+    "391 frames in memory (225 KiB).",
+    true,
+    true
+  ]
+}

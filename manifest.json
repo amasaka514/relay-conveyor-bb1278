@@ -1,0 +1,46 @@
+{
+  "title": "RELAY / 04｜双路包裹分拣线",
+  "order": "BB-1278/2730",
+  "author": "AI 模型 GPT-6.3-Astra，通过 Codex 用 bpy 代码生成，账号所有人 amasaka514 定稿",
+  "software": "Blender 5.0.0",
+  "project": "01_project/Relay.blend",
+  "generator": "01_project/build.py",
+  "render": {
+    "engine": "Cycles",
+    "resolution": [1920,1080],
+    "fps": 24,
+    "frames": 480,
+    "seconds": 20,
+    "samples": 12,
+    "denoise": "OpenImageDenoise",
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "display": "sRGB",
+    "exposure": 0,
+    "gamma": 1,
+    "frame_format": "PNG RGB 16 bits/channel",
+    "render_path": "//../04_render/<Scene>/####.png",
+    "external_postproduction": false,
+    "assembly": "05_edit/assemble.ps1 仅使用 FFmpeg 顺序拼接和编码，无外部调色、特效、配音或配乐",
+    "master": "07_output/Relay.mp4",
+    "codec": "H.264 yuv420p"
+  },
+  "scenes": [
+    {"scene":"S01","range":[1,72],"master_frames":[1,72],"seconds":3,"simulation":[1,72],"output":"04_render/S01/","matrices":"03_cache/S01.json"},
+    {"scene":"S02","range":[1,336],"master_frames":[73,408],"seconds":14,"simulation":[1,336],"output":"04_render/S02/","matrices":"03_cache/S02.json"},
+    {"scene":"S03","range":[320,391],"master_frames":[409,480],"seconds":3,"simulation":[1,391],"output":"04_render/S03/","matrices":"03_cache/S03.json"}
+  ],
+  "simulation": {
+    "engine": "Blender Rigid Body World / Bullet",
+    "seed": 6387,
+    "substeps_per_frame": 12,
+    "solver_iterations": 20,
+    "active": "4 × Parcel, 1 kg, BOX",
+    "passive": "运动带面、两套推板、两槽的底板和四壁",
+    "cache": "原生点缓存内嵌于 01_project/Relay.blend，03_cache/Simulation.blend 是独立的原生仿真缓存副本，另存逐帧矩阵和复核报告",
+    "verification": "03_cache/verify.json"
+  },
+  "third_party_assets": [],
+  "font": "Blender built-in Bfont",
+  "rights": "见 RIGHTS.md。允许本单评审、展示和约定商业用途免费使用、复制和修改，地域及期限不限，无需署名。"
+}

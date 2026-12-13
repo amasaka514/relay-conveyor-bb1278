@@ -1,0 +1,5 @@
+task.md
+tmp/
+04_render/
+__pycache__/
+*.blend1
